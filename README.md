@@ -26,9 +26,10 @@ An informational static website providing comprehensive details on COVID-19, inc
 
 Navigate into the project folder:
 
-Bash
+```
 cd Covid-19_Website
+```
 Open index.html in any web browser.
 
-License
+## License
 This project is licensed under the MIT License.
