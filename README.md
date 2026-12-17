@@ -20,9 +20,10 @@ An informational static website providing comprehensive details on COVID-19, inc
 - **GitHub Pages** for hosting
 
 ## Running Locally
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/NivedhGovil/Covid-19_Website.git](https://github.com/NivedhGovil/Covid-19_Website.git)
+Clone the repository:
+```bash
+git clone [https://github.com/NivedhGovil/Covid-19_Website.git](https://github.com/NivedhGovil/Covid-19_Website.git)
+```
 
 Navigate into the project folder:
 
